@@ -1,3 +1,3 @@
 Welcome to the Theatre wiki!
 
-Here you can find information about our project. This will be updated later.
+This is the wiki page for group project #1 of Introduction to Data Structures with Java. This project was a collaboration between Sam Atienza, Ryan Schoonover, Seth Wolf, and Zach Deall.
