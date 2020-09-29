@@ -10,3 +10,12 @@ The program runs off of a text based menu displayed in the console. On launch, t
 * C - Count movies
 * X - Terminate the program
 If no valid option is registered as input by the user, the user is prompted to retry and enter a valid input.
+
+The program consists of 7 classes:
+1. Theatre - Text based menu and where the main method resides
+1. Save - 
+1. Movies - Creation of movies object
+1. Edit - Holds editMovie method
+1. Display - 
+1. Count - 
+1. Add - 
