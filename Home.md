@@ -13,9 +13,11 @@ If no valid option is registered as input by the user, the user is prompted to r
 
 The program consists of 7 classes:
 1. Theatre - Text based menu and where the main method resides
-1. Save - 
-1. Movies - Creation of movies object
-1. Edit - Holds editMovie method
-1. Display - 
-1. Count - 
-1. Add - 
+2. Save - Holds save method
+3. Movies - Creation of movies object
+4. Edit - Holds editMovie method
+5. Display - Holds DisplayMovies method
+6. Count - Holds countMovies method
+7. Add - Holds addFile and addSorted methods
+
+In this repository along with the code used in the creation of the project, you can also find the sample file we used to test out the program (Movies.txt). Along with our sample input file, the comprehensive project report is also in the repository under the name "Project Report.docx". This project report includes a UML Diagram, multiple test cases, and short summaries of system design, future improvements, and group contributions.
